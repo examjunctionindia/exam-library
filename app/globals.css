@@ -396,3 +396,30 @@
   .el-bottom-nav{left:8px;right:8px}
   .el-bottom-nav button{font-size:8px}
 }
+
+
+/* Selected destination rises; the lift follows the open page. */
+@media(max-width:760px){
+  .el-bottom-nav button{
+    position:relative;
+    transform:translateY(0);
+    transition:transform .22s cubic-bezier(.2,.8,.2,1),background .22s ease,box-shadow .22s ease,color .22s ease;
+  }
+  .el-bottom-nav button:nth-child(2){
+    transform:translateY(0);
+    min-height:62px;
+    border:1px solid transparent;
+    background:transparent;
+    box-shadow:none;
+  }
+  .el-bottom-nav button.active,
+  .el-bottom-nav button:nth-child(2).active{
+    transform:translateY(-13px);
+    min-height:70px;
+    border:1px solid rgba(178,225,255,.95);
+    border-radius:22px;
+    background:linear-gradient(150deg,#69d7ff,#0876ff 50%,#0646cf);
+    color:#fff;
+    box-shadow:0 0 0 5px #f5f8ff,0 0 0 7px rgba(54,139,255,.35),0 0 28px rgba(39,150,255,.9),0 10px 24px rgba(0,67,190,.48),inset 0 1px 0 rgba(255,255,255,.7);
+  }
+}
