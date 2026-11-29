@@ -108,31 +108,7 @@ export default function StudentPortal() {
   };
 
   function renderHome() {
-    return <>
-      <div className="el-greeting"><p>{t.hi},</p><h1>Student 👋</h1></div>
-      <Card className="el-membership-strip" onClick={() => go("Membership")}>
-        <div className="el-membership-mark"><ShieldCheck size={20}/></div>
-        <div className="el-membership-copy"><span>{t.membership}</span><strong>{t.active}</strong><small>{t.notConnected}</small></div>
-        <ChevronRight size={19}/>
-      </Card>
-      <div className="el-home-grid">
-        <button onClick={() => { setSeatTab("My Seat"); go("Seats"); }}><span className="el-home-icon"><Armchair size={19}/></span><small>{t.mySeat}</small><strong>—</strong></button>
-        <button onClick={() => go("Attendance")}><span className="el-home-icon"><CalendarCheck size={19}/></span><small>{t.attendance}</small><strong>—</strong></button>
-        <button onClick={() => go("Membership")}><span className="el-home-icon"><ShieldCheck size={19}/></span><small>{t.membership}</small><strong>—</strong></button>
-        <button onClick={() => go("Fees")}><span className="el-home-icon"><BadgeIndianRupee size={19}/></span><small>{t.pendingFees}</small><strong>—</strong></button>
-      </div>
-      <div className="el-section-heading"><h2>{t.latest}</h2><button onClick={() => go("Notifications")}>{t.viewAll}<ChevronRight size={15}/></button></div>
-      <Card className="el-home-notice">
-        <div className="el-notice-line"><span className="el-notice-dot"/><div><strong>Welcome to EXAM LIBRARY</strong><small>{t.notConnected}</small></div><span className="el-notice-time">—</span></div>
-        <div className="el-notice-line"><span className="el-notice-dot muted-dot"/><div><strong>Library updates</strong><small>New notices will appear here.</small></div><span className="el-notice-time">—</span></div>
-      </Card>
-      <div className="el-section-heading"><h2>{t.quick}</h2></div>
-      <div className="el-quick-grid">
-        <button onClick={() => { setSeatTab("Seat Availability"); go("Seats"); }}><LayoutGrid size={18}/><span>{t.availability}</span><ArrowUpRight size={15}/></button>
-        <button onClick={() => go("Library Rules")}><FileText size={18}/><span>{t.rules}</span><ArrowUpRight size={15}/></button>
-        <button onClick={() => go("Help & Support")}><CircleHelp size={18}/><span>{t.support}</span><ArrowUpRight size={15}/></button>
-      </div>
-    </>;
+    return <div className="el-greeting"><p>{t.hi},</p><h1>Student Name 👋</h1></div>;
   }
 
   function renderSeats() {
