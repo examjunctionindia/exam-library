@@ -495,3 +495,67 @@
 .el-sidebar-logo{width:46px;height:46px;flex:none;object-fit:contain;filter:drop-shadow(0 3px 7px rgba(8,42,110,.22))}
 .auth-brand-logo{width:48px;height:48px;flex:none;object-fit:contain;filter:drop-shadow(0 3px 9px rgba(0,0,0,.22))}
 .auth-mobile-logo .auth-brand-logo{width:42px;height:42px;filter:drop-shadow(0 3px 7px rgba(8,42,110,.2))}
+
+
+/* EXAM LIBRARY original hybrid dock — all five labels stay visible */
+@media(max-width:760px){
+  .el-bottom-nav{
+    left:12px!important;right:12px!important;
+    bottom:calc(9px + env(safe-area-inset-bottom))!important;
+    min-height:76px!important;
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    align-items:center!important;
+    gap:4px!important;
+    padding:7px 8px!important;
+    border:1px solid rgba(133,184,255,.58)!important;
+    border-radius:25px!important;
+    background:linear-gradient(112deg,#071936 0%,#0b2d68 52%,#073d91 100%)!important;
+    box-shadow:0 12px 30px rgba(5,30,83,.3),0 0 0 4px rgba(255,255,255,.88),inset 0 1px 0 rgba(255,255,255,.22)!important;
+    overflow:visible!important;
+  }
+  .el-bottom-nav:before{
+    content:""!important;position:absolute!important;inset:1px 20px auto!important;
+    height:1px!important;background:linear-gradient(90deg,transparent,rgba(154,218,255,.9),transparent)!important;
+  }
+  .el-bottom-nav button{
+    min-width:0!important;min-height:57px!important;
+    display:flex!important;flex-direction:column!important;
+    align-items:center!important;justify-content:center!important;
+    gap:4px!important;padding:5px 1px!important;
+    border:1px solid transparent!important;border-radius:16px!important;
+    background:transparent!important;color:#c8d9f4!important;
+    font-size:9px!important;font-weight:750!important;
+    line-height:1.1!important;letter-spacing:0!important;
+    transform:none!important;box-shadow:none!important;
+  }
+  .el-bottom-nav button svg{width:20px!important;height:20px!important;stroke-width:2.1!important}
+  .el-bottom-nav button span{display:block!important;white-space:nowrap!important;line-height:1.1!important}
+  .el-bottom-nav button.active{
+    min-height:59px!important;transform:translateY(-5px)!important;
+    border-color:rgba(164,218,255,.75)!important;
+    border-radius:17px!important;
+    background:linear-gradient(145deg,#3197ff,#0862eb 65%,#073d9f)!important;
+    color:#fff!important;
+    box-shadow:0 0 0 3px rgba(245,248,255,.96),0 0 18px rgba(48,143,255,.55),0 7px 15px rgba(0,14,56,.32),inset 0 1px 0 rgba(255,255,255,.5)!important;
+  }
+  /* Raised center Seat shortcut: hybrid of the two reference styles */
+  .el-bottom-nav button:nth-child(2){
+    min-height:66px!important;transform:translateY(-10px)!important;
+    border:1px solid rgba(178,225,255,.95)!important;
+    border-radius:19px!important;
+    background:linear-gradient(150deg,#54c9ff 0%,#0875ff 50%,#073eae 100%)!important;
+    color:#fff!important;
+    box-shadow:0 0 0 4px #f4f7ff,0 0 0 6px rgba(46,139,255,.2),0 9px 20px rgba(0,67,190,.36),inset 0 1px 0 rgba(255,255,255,.68)!important;
+  }
+  .el-bottom-nav button:nth-child(2).active{
+    transform:translateY(-12px)!important;
+    background:linear-gradient(150deg,#72dcff 0%,#0878ff 50%,#0646c8 100%)!important;
+    box-shadow:0 0 0 4px #f4f7ff,0 0 0 7px rgba(54,139,255,.28),0 0 24px rgba(39,150,255,.72),0 10px 22px rgba(0,67,190,.42),inset 0 1px 0 rgba(255,255,255,.72)!important;
+  }
+  .el-content{padding-bottom:calc(125px + env(safe-area-inset-bottom))!important}
+}
+@media(max-width:390px){
+  .el-bottom-nav{left:8px!important;right:8px!important;gap:1px!important;padding-left:5px!important;padding-right:5px!important}
+  .el-bottom-nav button{font-size:8px!important;gap:3px!important}
+  .el-bottom-nav button svg{width:19px!important;height:19px!important}
+}
