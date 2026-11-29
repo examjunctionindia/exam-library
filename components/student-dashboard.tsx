@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   Home, BookOpen, Armchair, CalendarDays, Wallet, CreditCard, Bell, FileText,
@@ -152,7 +153,7 @@ export default function StudentDashboard() {
       <header className="topbar">
         <div className="mobile-brand"><span className="brand-mark">E</span><b>EXAM LIBRARY</b></div>
         <div className="breadcrumb"><span>Student Portal</span><ChevronRight size={14}/><b>{page}</b></div>
-        <div className="top-actions"><button className="icon-btn" aria-label="Toggle theme" onClick={toggleTheme}>{dark?<Sun size={19}/>:<Moon size={19}/>}</button><button className="notification-btn" aria-label="Notifications" onClick={()=>go("Notifications")}><Bell size={19}/>{unread>0&&<i/>}</button><button className="profile-chip" onClick={()=>go("My Profile")}><span className="avatar">S</span><span>Student</span><ChevronRight size={14}/></button><button className="mobile-menu-btn" onClick={()=>setMobileMenu(v=>!v)} aria-label="Open menu">{mobileMenu?<X/>:<Menu/>}</button></div>
+        <div className="top-actions"><button className="icon-btn" aria-label="Toggle theme" onClick={toggleTheme}>{dark?<Sun size={19}/>:<Moon size={19}/>}</button><button className="notification-btn" aria-label="Notifications" onClick={()=>go("Notifications")}><Bell size={19}/>{unread>0&&<i/>}</button><Link className="auth-nav-link" href="/login">Sign in</Link><Link className="auth-nav-cta" href="/register">Register</Link><button className="profile-chip" onClick={()=>go("My Profile")}><span className="avatar">S</span><span>Student</span><ChevronRight size={14}/></button><button className="mobile-menu-btn" onClick={()=>setMobileMenu(v=>!v)} aria-label="Open menu">{mobileMenu?<X/>:<Menu/>}</button></div>
       </header>
       {mobileMenu&&<div className="mobile-drawer"><div className="drawer-head"><b>Student Menu</b><button onClick={()=>setMobileMenu(false)}><X size={19}/></button></div>{pages.map(item=>{const Icon=item.icon;return <button key={item.name} onClick={()=>go(item.name)}><Icon size={18}/>{item.name}</button>;})}</div>}
       <div className="page-content">{renderPage()}<footer className="page-footer"><span>© {new Date().getFullYear()} EXAM LIBRARY</span><span>Student Portal · Frontend Preview</span></footer></div>
