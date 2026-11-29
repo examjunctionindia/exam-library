@@ -1,5 +1,8 @@
-import { AccessForm } from "@/components/portal-pages";
+import type { Metadata } from "next";
+import AuthForm from "@/components/auth-form";
+
+export const metadata: Metadata = { title: "Student Login | EXAM LIBRARY" };
 
 export default function LoginPage() {
-  return <AccessForm mode="login"/>;
+  return <AuthForm mode="login" />;
 }
