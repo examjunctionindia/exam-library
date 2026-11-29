@@ -559,3 +559,86 @@
   .el-bottom-nav button{font-size:8px!important;gap:3px!important}
   .el-bottom-nav button svg{width:19px!important;height:19px!important}
 }
+
+
+/* Screenshot-inspired EXAM LIBRARY mobile dock: white pill with raised centre action */
+@media(max-width:760px){
+  .el-bottom-nav{
+    position:fixed!important;
+    left:18px!important;right:18px!important;
+    bottom:calc(12px + env(safe-area-inset-bottom))!important;
+    z-index:80!important;
+    display:grid!important;
+    grid-template-columns:repeat(5,minmax(0,1fr))!important;
+    align-items:end!important;
+    gap:2px!important;
+    min-height:78px!important;
+    padding:8px 8px 7px!important;
+    border:1px solid rgba(20,40,70,.06)!important;
+    border-radius:28px!important;
+    background:rgba(255,255,255,.97)!important;
+    box-shadow:0 9px 28px rgba(21,35,61,.16),0 2px 7px rgba(21,35,61,.06)!important;
+    backdrop-filter:blur(18px)!important;
+    -webkit-backdrop-filter:blur(18px)!important;
+    overflow:visible!important;
+  }
+  .el-bottom-nav:before{display:none!important}
+  .el-bottom-nav button{
+    min-width:0!important;min-height:58px!important;
+    display:flex!important;flex-direction:column!important;
+    align-items:center!important;justify-content:center!important;
+    gap:4px!important;padding:3px 1px!important;
+    border:0!important;border-radius:16px!important;
+    background:transparent!important;
+    color:#555b65!important;
+    font-size:9px!important;font-weight:650!important;
+    line-height:1.1!important;letter-spacing:0!important;
+    transform:none!important;box-shadow:none!important;
+  }
+  .el-bottom-nav button svg{
+    width:23px!important;height:23px!important;
+    stroke-width:2!important;color:inherit!important;
+  }
+  .el-bottom-nav button span{
+    display:block!important;white-space:nowrap!important;
+    line-height:1.1!important;
+  }
+  .el-bottom-nav button.active{
+    min-height:58px!important;transform:none!important;
+    border:0!important;background:transparent!important;
+    color:#111827!important;box-shadow:none!important;
+    font-weight:850!important;
+  }
+  .el-bottom-nav button.active svg{color:#111827!important}
+  /* Attendance is the central quick action, matching the raised middle control in the reference. */
+  .el-bottom-nav button:nth-child(3){
+    transform:translateY(-15px)!important;
+    gap:5px!important;
+    color:#555b65!important;
+  }
+  .el-bottom-nav button:nth-child(3) svg{
+    box-sizing:content-box!important;
+    width:25px!important;height:25px!important;
+    padding:13px!important;
+    border:1px solid rgba(30,45,70,.05)!important;
+    border-radius:50%!important;
+    background:#fff!important;
+    color:#172033!important;
+    box-shadow:0 0 0 6px rgba(255,255,255,.92),0 7px 20px rgba(24,39,75,.16)!important;
+  }
+  .el-bottom-nav button:nth-child(3).active{
+    color:#172033!important;
+    transform:translateY(-15px)!important;
+  }
+  .el-bottom-nav button:nth-child(3).active svg{
+    color:#075bd8!important;
+    box-shadow:0 0 0 6px rgba(255,255,255,.96),0 8px 22px rgba(20,85,180,.2)!important;
+  }
+  .el-content{padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
+}
+@media(max-width:390px){
+  .el-bottom-nav{left:12px!important;right:12px!important;padding-left:5px!important;padding-right:5px!important}
+  .el-bottom-nav button{font-size:8px!important}
+  .el-bottom-nav button svg{width:21px!important;height:21px!important}
+  .el-bottom-nav button:nth-child(3) svg{width:24px!important;height:24px!important;padding:12px!important}
+}
