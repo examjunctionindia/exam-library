@@ -1,5 +1,5 @@
-import StudentDashboard from "@/components/student-dashboard";
+import StudentPortal from "@/components/student-portal";
 
 export default function Home() {
-  return <StudentDashboard />;
+  return <StudentPortal />;
 }
