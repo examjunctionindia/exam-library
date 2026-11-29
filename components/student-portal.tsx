@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   Home, Armchair, CalendarDays, Wallet, UserRound, Bell, ChevronRight,
@@ -51,8 +50,8 @@ const copy = {
   },
 };
 
-function Card({ children, className = "" }: { children: React.ReactNode; className?: string }) {
-  return <section className={`el-card ${className}`}>{children}</section>;
+function Card({ children, className = "", onClick }: { children: React.ReactNode; className?: string; onClick?: () => void }) {
+  return <section className={`el-card ${className}`} onClick={onClick}>{children}</section>;
 }
 function PageTitle({ title, subtitle }: { title: string; subtitle?: string }) {
   return <div className="el-page-title"><div><h1>{title}</h1>{subtitle && <p>{subtitle}</p>}</div></div>;
