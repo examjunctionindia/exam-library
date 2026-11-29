@@ -423,3 +423,5 @@
     box-shadow:0 0 0 5px #f5f8ff,0 0 0 7px rgba(54,139,255,.35),0 0 28px rgba(39,150,255,.9),0 10px 24px rgba(0,67,190,.48),inset 0 1px 0 rgba(255,255,255,.7);
   }
 }
+
+@media(max-width:760px){.el-mobile-brand{display:flex;align-items:center;gap:11px;min-width:0}.el-brand-logo{width:58px;height:58px;flex:none;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(8,42,110,.24))}.el-brand-copy{display:grid;gap:2px;text-align:left;white-space:nowrap}.el-brand-copy b{font-size:16px;line-height:1.1;letter-spacing:-.55px;color:#071d4d;font-weight:950}.el-brand-copy b i{font-style:normal;color:#1768ec}.el-brand-copy small{font-size:9px;letter-spacing:.25px;color:#405b86;font-weight:700}.el-brand-mark{display:none}}
