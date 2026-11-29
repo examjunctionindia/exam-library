@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><radialGradient id="bg" cx="36%" cy="25%" r="78%"><stop stop-color="#1769e8"/><stop offset=".52" stop-color="#082c79"/><stop offset="1" stop-color="#03143f"/></radialGradient><linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c8e3ff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<circle cx="100" cy="100" r="96" fill="url(#bg)" stroke="#4e9aff" stroke-width="3"/>
+<circle cx="100" cy="100" r="83" fill="none" stroke="#9bcaff" stroke-opacity=".45" stroke-width="1.5"/>
+<g fill="none" stroke="url(#silver)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 126C25 105 30 70 47 49M152 126c23-21 18-56 1-77"/>
+<path d="M46 116l-11-4 2 13M42 99l-12-1 5 11M43 80l-11 3 8 9M52 62l-9 7 11 5M154 116l11-4-2 13M158 99l12-1-5 11M157 80l11 3-8 9M148 62l9 7-11 5"/>
+<path d="M55 133c-9-10-13-20-15-31M145 133c9-10 13-20 15-31"/>
+</g>
+<g filter="url(#glow)" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+<path d="M100 48c-17-12-34-12-49-5v57c17-7 33-5 49 8 16-13 32-15 49-8V43c-15-7-32-7-49 5z" fill="#f5fbff"/>
+<path d="M100 51v56" fill="none"/>
+<path d="M56 51c13-4 27-1 38 7v40c-12-8-25-10-38-7zM144 51c-13-4-27-1-38 7v40c12-8 25-10 38-7z" fill="#071d50" stroke="#dceeff" stroke-width="2.4"/>
+<path d="M70 57c8 0 15 3 21 8M130 57c-8 0-15 3-21 8" fill="none" stroke="#fff" stroke-width="2"/>
+</g>
+<path d="M57 137h86" stroke="#d8ecff" stroke-width="2" opacity=".8"/>
+<text x="100" y="154" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="900" letter-spacing="2">EXAM</text>
+<text x="100" y="174" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="1.2">LIBRARY</text>
+</svg>
