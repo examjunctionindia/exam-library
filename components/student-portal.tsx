@@ -108,7 +108,56 @@ export default function StudentPortal() {
   };
 
   function renderHome() {
-    return <div className="el-greeting"><p>{t.hi},</p><h1>Student Name 👋</h1></div>;
+    return <>
+      <div className="el-home-welcome">
+        <div><p>{t.hi},</p><h1>Student Name <span>👋</span></h1><small>Your study space. Your next step.</small></div>
+        <span className="el-home-welcome-mark"><BookOpen size={25}/></span>
+      </div>
+
+      <section className="el-library-hero">
+        <div className="el-library-hero-copy">
+          <span className="el-hero-kicker"><span/> EXAM LIBRARY</span>
+          <h2>Your Focus.<br/><em>Your Future.</em></h2>
+          <p>A better place to study, stay consistent and grow every day.</p>
+          <button onClick={() => go("Seats")}>Explore Your Library <ArrowUpRight size={17}/></button>
+        </div>
+        <div className="el-hero-visual" aria-hidden="true">
+          <div className="el-hero-window"><div className="el-hero-shelf shelf-one"/><div className="el-hero-shelf shelf-two"/><div className="el-hero-desk"/><div className="el-hero-lamp"/></div>
+          <div className="el-hero-sign"><BookOpen size={24}/><b>EXAM<br/>LIBRARY</b></div>
+          <span className="el-hero-glow"/>
+        </div>
+        <div className="el-hero-bottom-line"><span>READ</span><i/> <span>PREPARE</span><i/> <span>EXCEL</span></div>
+      </section>
+
+      <div className="el-home-stat-grid">
+        <button className="el-home-stat stat-seat" onClick={() => go("Seats")}><span className="el-stat-icon"><Armchair size={22}/></span><strong>My Seat</strong><b>Not assigned</b><small>Seat details <ChevronRight size={13}/></small></button>
+        <button className="el-home-stat stat-membership" onClick={() => go("Membership")}><span className="el-stat-icon"><ShieldCheck size={22}/></span><strong>Membership</strong><b>Not assigned</b><small>View status <ChevronRight size={13}/></small></button>
+        <button className="el-home-stat stat-attendance" onClick={() => go("Attendance")}><span className="el-stat-icon"><CalendarCheck size={22}/></span><strong>Attendance</strong><b>View record</b><small>Open attendance <ChevronRight size={13}/></small></button>
+        <button className="el-home-stat stat-fees" onClick={() => go("Fees")}><span className="el-stat-icon"><BadgeIndianRupee size={22}/></span><strong>Fees</strong><b>View details</b><small>Fee information <ChevronRight size={13}/></small></button>
+      </div>
+
+      <div className="el-home-section-head">
+        <div><span className="el-section-eyebrow">STAY UPDATED</span><h2><Bell size={19}/> Library Announcements</h2></div>
+        <button onClick={() => go("Notifications")}>View all <ArrowUpRight size={15}/></button>
+      </div>
+      <Card className="el-home-announcement">
+        <span className="el-announcement-icon"><Info size={23}/></span>
+        <div><span className="el-announcement-tag">UPDATES</span><strong>Library updates will appear here</strong><p>Timings, important notices and announcements from library management.</p></div>
+        <ChevronRight size={19}/>
+      </Card>
+
+      <div className="el-home-section-head el-quick-heading">
+        <div><span className="el-section-eyebrow">YOUR LIBRARY AT A GLANCE</span><h2><span className="el-quick-star">✦</span> Quick Access</h2></div>
+        <span className="el-home-motto">Your Success, Our Priority</span>
+      </div>
+      <div className="el-home-quick-grid">
+        <button className="quick-my-seat" onClick={() => go("Seats")}><span className="el-quick-card-icon"><Armchair size={27}/></span><strong>My Seat</strong><small>Check your seat details</small><i><ChevronRight size={18}/></i></button>
+        <button className="quick-attendance" onClick={() => go("Attendance")}><span className="el-quick-card-icon"><CalendarCheck size={27}/></span><strong>My Attendance</strong><small>View attendance record</small><i><ChevronRight size={18}/></i></button>
+        <button className="quick-fees" onClick={() => go("Fees")}><span className="el-quick-card-icon"><Wallet size={27}/></span><strong>Fee Details</strong><small>Check fees and receipts</small><i><ChevronRight size={18}/></i></button>
+        <button className="quick-profile" onClick={() => go("Profile")}><span className="el-quick-card-icon"><UserRound size={27}/></span><strong>My Profile</strong><small>Personal and membership info</small><i><ChevronRight size={18}/></i></button>
+      </div>
+      <div className="el-home-preview-note"><Info size={15}/> Preview design: live seat, attendance, fee and announcement data will appear after backend integration.</div>
+    </>;
   }
 
   function renderSeats() {
