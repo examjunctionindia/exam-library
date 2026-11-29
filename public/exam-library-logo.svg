@@ -1,37 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-<defs><radialGradient id="bg" cx="36%" cy="25%" r="78%"><stop stop-color="#1769e8"/><stop offset=".52" stop-color="#082c79"/><stop offset="1" stop-color="#03143f"/></radialGradient><linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c8e3ff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<circle cx="100" cy="100" r="96" fill="url(#bg)" stroke="#4e9aff" stroke-width="3"/>
-<circle cx="100" cy="100" r="83" fill="none" stroke="#9bcaff" stroke-opacity=".45" stroke-width="1.5"/>
-<g fill="none" stroke="url(#silver)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M48 126C25 105 30 70 47 49M152 126c23-21 18-56 1-77"/>
-<path d="M46 116l-11-4 2 13M42 99l-12-1 5 11M43 80l-11 3 8 9M52 62l-9 7 11 5M154 116l11-4-2 13M158 99l12-1-5 11M157 80l11 3-8 9M148 62l9 7-11 5"/>
-<path d="M55 133c-9-10-13-20-15-31M145 133c9-10 13-20 15-31"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+<title id="title">EXAM LIBRARY</title>
+<desc id="desc">A premium navy and royal blue circular emblem with a book opening between laurel branches.</desc>
+<defs>
+  <radialGradient id="medallion" cx="32%" cy="20%" r="90%">
+    <stop offset="0" stop-color="#287cf0"/>
+    <stop offset=".42" stop-color="#0b3b9c"/>
+    <stop offset="1" stop-color="#06183f"/>
+  </radialGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff"/>
+    <stop offset="1" stop-color="#b9d8ff"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff0b0"/>
+    <stop offset=".5" stop-color="#e9bd55"/>
+    <stop offset="1" stop-color="#fff0b0"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
+    <feOffset dy="2" result="offset"/>
+    <feComponentTransfer><feFuncA type=" ಮಾತ್ರ" slope=".25"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<circle cx="120" cy="120" r="115" fill="#041333" opacity=".22"/>
+<circle cx="120" cy="117" r="111" fill="url(#medallion)" stroke="url(#gold)" stroke-width="3.2"/>
+<circle cx="120" cy="117" r="101" fill="none" stroke="#d9eaff" stroke-opacity=".58" stroke-width="1.5"/>
+<circle cx="120" cy="117" r="95" fill="none" stroke="#6eacff" stroke-opacity=".28" stroke-width="1"/>
+
+<!-- Symmetrical laurel branches -->
+<g fill="none" stroke="url(#silver)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M66 151C43 128 44 88 68 59M174 151c23-23 22-63-2-92"/>
+  <path d="M57 139l-13-3 5 12M49 119l-13 1 8 10M49 98l-12 5 11 7M57 78l-10 8 13 4M69 62l-6 12 13 1"/>
+  <path d="M183 139l13-3-5 12M191 119l13 1-8 10M191 98l12 5-11 7M183 78l10 8-13 4M171 62l6 12-13 1"/>
+  <path d="M66 151l-7-9M174 151l7-9"/>
 </g>
-<g filter="url(#glow)" stroke="#fff" stroke-width="3.6" stroke-linejoin="round">
-  <path d="M100 47v68" fill="none" stroke="#dceeff" stroke-width="5"/>
+
+<!-- Book: only the two pages animate; emblem remains still -->
+<g filter="url(#shadow)" stroke-linejoin="round">
+  <path d="M120 73v68" fill="none" stroke="#e8f3ff" stroke-width="4.2" stroke-linecap="round"/>
   <g class="book-left">
-    <path d="M100 50c-16-11-31-13-46-7v57c16-6 31-4 46 8z" fill="#f5fbff"/>
-    <path d="M57 51c13-4 27-1 38 7v40c-12-8-25-10-38-7z" fill="#071d50" stroke="#dceeff" stroke-width="2.2"/>
-    <path d="M68 57c9 0 18 4 24 9M68 69c9 0 18 4 24 9M68 81c9 0 18 4 24 9" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M120 80c-17-13-35-16-52-9v55c19-6 36-2 52 11z" fill="#f8fbff" stroke="#fff" stroke-width="2.6"/>
+    <path d="M72 81c15-4 31 0 43 9v38c-13-9-28-12-43-8z" fill="#0a347f" stroke="#cfe5ff" stroke-width="1.6"/>
+    <path d="M81 91c10 0 20 4 27 9M81 103c10 0 20 4 27 9M81 115c10 0 20 4 27 9" fill="none" stroke="#f4f9ff" stroke-width="2" stroke-linecap="round"/>
   </g>
   <g class="book-right">
-    <path d="M100 50c16-11 31-13 46-7v57c-16-6-31-4-46 8z" fill="#f5fbff"/>
-    <path d="M143 51c-13-4-27-1-38 7v40c12-8 25-10 38-7z" fill="#071d50" stroke="#dceeff" stroke-width="2.2"/>
-    <path d="M132 57c-9 0-18 4-24 9M132 69c-9 0-18 4-24 9M132 81c-9 0-18 4-24 9" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M120 80c17-13 35-16 52-9v55c-19-6-36-2-52 11z" fill="#f8fbff" stroke="#fff" stroke-width="2.6"/>
+    <path d="M168 81c-15-4-31 0-43 9v38c13-9 28-12 43-8z" fill="#0a347f" stroke="#cfe5ff" stroke-width="1.6"/>
+    <path d="M159 91c-10 0-20 4-27 9M159 103c-10 0-20 4-27 9M159 115c-10 0-20 4-27 9" fill="none" stroke="#f4f9ff" stroke-width="2" stroke-linecap="round"/>
   </g>
 </g>
+
+<path d="M78 157h84" stroke="url(#gold)" stroke-width="2.2" stroke-linecap="round"/>
+<text x="120" y="179" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="800" letter-spacing="2.1">EXAM</text>
+<text x="120" y="199" text-anchor="middle" fill="#e4f0ff" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" letter-spacing="2">LIBRARY</text>
+<path d="M91 210h58" stroke="#9ec9ff" stroke-width="1.2" opacity=".7" stroke-linecap="round"/>
+
 <style>
-.book-left,.book-right{transform-box:view-box;transform-origin:100px 78px;animation:bookOpenClose 5s cubic-bezier(.42,0,.25,1) infinite}
-.book-left{transform-origin:100px 78px}
-.book-right{transform-origin:100px 78px}
+.book-left,.book-right{transform-box:view-box;transform-origin:120px 112px;animation:bookOpenClose 5.4s cubic-bezier(.42,0,.25,1) infinite}
+.book-left{transform-origin:120px 112px}
+.book-right{transform-origin:120px 112px}
 @keyframes bookOpenClose{
-  0%,12%{transform:scaleX(.035)}
-  38%,68%{transform:scaleX(1)}
-  92%,100%{transform:scaleX(.035)}
+  0%,13%{transform:scaleX(.045)}
+  39%,67%{transform:scaleX(1)}
+  93%,100%{transform:scaleX(.045)}
 }
-@media(prefers-reduced-motion:reduce){.book-left,.book-right{animation:none;transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){
+  .book-left,.book-right{animation:none;transform:scaleX(1)}
+}
 </style>
-<path d="M57 137h86" stroke="#d8ecff" stroke-width="2" opacity=".8"/>
-<text x="100" y="154" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="900" letter-spacing="2">EXAM</text>
-<text x="100" y="174" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="1.2">LIBRARY</text>
 </svg>
