@@ -241,7 +241,7 @@ export default function StudentPortal() {
   const desktopLinks: Page[] = ["Home", "Seats", "Attendance", "Fees", "Profile", "Membership", "Notifications", "Library Rules", "Help & Support", "Settings"];
   return <div className="el-app-shell">
     <aside className="el-sidebar">
-      <button className="el-brand" onClick={() => go("Home")}><span className="el-brand-mark">E</span><span>EXAM LIBRARY<small>YOUR STUDY SPACE</small></span></button>
+      <button className="el-brand" onClick={() => go("Home")}><img className="el-sidebar-logo" src="/exam-library/exam-library-logo.svg" alt="" /><span>EXAM LIBRARY<small>YOUR STUDY SPACE</small></span></button>
       <div className="el-side-label">STUDENT PORTAL</div>
       {desktopLinks.map(link => { const Icon = ({Home, Seats: Armchair, Attendance: CalendarDays, Fees: Wallet, Profile: UserRound, Membership: ShieldCheck, Notifications: Bell, "Library Rules": FileText, "Help & Support": CircleHelp, Settings, "Payment History": ReceiptText}[link] || Home); return <button key={link} className={page === link ? "active" : ""} onClick={() => go(link)}><Icon size={18}/><span>{pageLabels[link]}</span>{link === "Notifications" && unread > 0 && <i>{unread}</i>}</button>; })}
       <div className="el-sidebar-foot"><BookOpen size={18}/><b>Your study space</b><small>EXAM LIBRARY Student Portal</small></div>
