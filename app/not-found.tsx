@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <main style={{minHeight:"75vh",display:"grid",placeItems:"center",padding:24,textAlign:"center",fontFamily:"system-ui"}}><div><div style={{fontSize:64,fontWeight:900,color:"#315fce"}}>404</div><h1>Page not found</h1><p style={{color:"#71809a"}}>The page you are looking for may have moved or does not exist.</p><Link href="/" style={{display:"inline-block",marginTop:12,padding:"11px 18px",borderRadius:10,background:"#315fce",color:"white"}}>Back to Student Portal</Link></div></main>; }
