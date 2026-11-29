@@ -425,3 +425,27 @@
 }
 
 @media(max-width:760px){.el-mobile-brand{display:flex;align-items:center;gap:11px;min-width:0}.el-brand-logo{width:58px;height:58px;flex:none;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(8,42,110,.24))}.el-brand-copy{display:grid;gap:2px;text-align:left;white-space:nowrap}.el-brand-copy b{font-size:16px;line-height:1.1;letter-spacing:-.55px;color:#071d4d;font-weight:950}.el-brand-copy b i{font-style:normal;color:#1768ec}.el-brand-copy small{font-size:9px;letter-spacing:.25px;color:#405b86;font-weight:700}.el-brand-mark{display:none}}
+
+
+/* EXAM LIBRARY emblem: subtle premium 3D motion */
+@media(max-width:760px){
+  .el-brand-logo{
+    transform-style:preserve-3d;
+    transform-origin:center;
+    perspective:700px;
+    animation:elLogo3D 9s ease-in-out infinite;
+    will-change:transform,filter;
+  }
+  .el-mobile-brand:active .el-brand-logo{
+    animation-play-state:paused;
+    transform:perspective(700px) rotateX(-12deg) rotateY(18deg) scale(1.07);
+    filter:drop-shadow(0 8px 13px rgba(0,74,190,.42));
+  }
+}
+@keyframes elLogo3D{
+  0%,100%{transform:perspective(700px) rotateY(-12deg) rotateX(4deg) translateY(0) scale(1);filter:drop-shadow(0 4px 8px rgba(8,42,110,.24))}
+  50%{transform:perspective(700px) rotateY(16deg) rotateX(-5deg) translateY(-4px) scale(1.045);filter:drop-shadow(0 9px 13px rgba(0,74,190,.38))}
+}
+@media(prefers-reduced-motion:reduce){
+  .el-brand-logo{animation:none!important;transform:none!important}
+}
