@@ -7,12 +7,30 @@
 <path d="M46 116l-11-4 2 13M42 99l-12-1 5 11M43 80l-11 3 8 9M52 62l-9 7 11 5M154 116l11-4-2 13M158 99l12-1-5 11M157 80l11 3-8 9M148 62l9 7-11 5"/>
 <path d="M55 133c-9-10-13-20-15-31M145 133c9-10 13-20 15-31"/>
 </g>
-<g filter="url(#glow)" stroke="#fff" stroke-width="4" stroke-linejoin="round">
-<path d="M100 48c-17-12-34-12-49-5v57c17-7 33-5 49 8 16-13 32-15 49-8V43c-15-7-32-7-49 5z" fill="#f5fbff"/>
-<path d="M100 51v56" fill="none"/>
-<path d="M56 51c13-4 27-1 38 7v40c-12-8-25-10-38-7zM144 51c-13-4-27-1-38 7v40c12-8 25-10 38-7z" fill="#071d50" stroke="#dceeff" stroke-width="2.4"/>
-<path d="M70 57c8 0 15 3 21 8M130 57c-8 0-15 3-21 8" fill="none" stroke="#fff" stroke-width="2"/>
+<g filter="url(#glow)" stroke="#fff" stroke-width="3.6" stroke-linejoin="round">
+  <path d="M100 47v68" fill="none" stroke="#dceeff" stroke-width="5"/>
+  <g class="book-left">
+    <path d="M100 50c-16-11-31-13-46-7v57c16-6 31-4 46 8z" fill="#f5fbff"/>
+    <path d="M57 51c13-4 27-1 38 7v40c-12-8-25-10-38-7z" fill="#071d50" stroke="#dceeff" stroke-width="2.2"/>
+    <path d="M68 57c9 0 18 4 24 9M68 69c9 0 18 4 24 9M68 81c9 0 18 4 24 9" fill="none" stroke="#fff" stroke-width="2"/>
+  </g>
+  <g class="book-right">
+    <path d="M100 50c16-11 31-13 46-7v57c-16-6-31-4-46 8z" fill="#f5fbff"/>
+    <path d="M143 51c-13-4-27-1-38 7v40c12-8 25-10 38-7z" fill="#071d50" stroke="#dceeff" stroke-width="2.2"/>
+    <path d="M132 57c-9 0-18 4-24 9M132 69c-9 0-18 4-24 9M132 81c-9 0-18 4-24 9" fill="none" stroke="#fff" stroke-width="2"/>
+  </g>
 </g>
+<style>
+.book-left,.book-right{transform-box:view-box;transform-origin:100px 78px;animation:bookOpenClose 5s cubic-bezier(.42,0,.25,1) infinite}
+.book-left{transform-origin:100px 78px}
+.book-right{transform-origin:100px 78px}
+@keyframes bookOpenClose{
+  0%,12%{transform:scaleX(.035)}
+  38%,68%{transform:scaleX(1)}
+  92%,100%{transform:scaleX(.035)}
+}
+@media(prefers-reduced-motion:reduce){.book-left,.book-right{animation:none;transform:scaleX(1)}}
+</style>
 <path d="M57 137h86" stroke="#d8ecff" stroke-width="2" opacity=".8"/>
 <text x="100" y="154" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="900" letter-spacing="2">EXAM</text>
 <text x="100" y="174" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="900" letter-spacing="1.2">LIBRARY</text>
