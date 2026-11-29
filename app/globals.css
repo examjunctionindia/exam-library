@@ -449,3 +449,54 @@
 @media(prefers-reduced-motion:reduce){
   .el-brand-logo{animation:none!important;transform:none!important}
 }
+
+
+/* Compact bottom navigation: balanced phone footprint */
+@media(max-width:760px){
+  .el-bottom-nav{
+    min-height:68px!important;
+    padding:5px 6px!important;
+    left:12px!important;
+    right:12px!important;
+    bottom:calc(7px + env(safe-area-inset-bottom))!important;
+    border-radius:24px!important;
+  }
+  .el-bottom-nav button{
+    min-height:52px!important;
+    padding:5px 2px!important;
+    gap:3px!important;
+    border-radius:16px!important;
+    font-size:9px!important;
+    transform:translateY(0);
+  }
+  .el-bottom-nav button svg{
+    width:20px!important;
+    height:20px!important;
+  }
+  .el-bottom-nav button.active{
+    min-height:56px!important;
+    transform:translateY(-7px)!important;
+    border:1px solid rgba(178,225,255,.9)!important;
+    border-radius:18px!important;
+    background:linear-gradient(145deg,#2f92ff,#0758e8 62%,#07389b)!important;
+    color:#fff!important;
+    box-shadow:0 0 0 3px #f5f8ff,0 0 16px rgba(48,143,255,.55),0 6px 13px rgba(0,14,56,.3),inset 0 1px 0 rgba(255,255,255,.45)!important;
+  }
+  .el-bottom-nav button:nth-child(2),
+  .el-bottom-nav button:nth-child(2).active{
+    min-height:52px!important;
+    transform:translateY(0);
+    border:1px solid transparent;
+    background:transparent;
+    color:#d8e7ff;
+    box-shadow:none;
+  }
+  .el-bottom-nav button:nth-child(2).active{
+    min-height:56px!important;
+    transform:translateY(-7px)!important;
+    border:1px solid rgba(178,225,255,.9)!important;
+    background:linear-gradient(145deg,#2f92ff,#0758e8 62%,#07389b)!important;
+    color:#fff!important;
+    box-shadow:0 0 0 3px #f5f8ff,0 0 16px rgba(48,143,255,.55),0 6px 13px rgba(0,14,56,.3),inset 0 1px 0 rgba(255,255,255,.45)!important;
+  }
+}
