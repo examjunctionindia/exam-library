@@ -490,3 +490,8 @@
     box-shadow:0 0 0 3px #f5f8ff,0 0 16px rgba(48,143,255,.55),0 6px 13px rgba(0,14,56,.3),inset 0 1px 0 rgba(255,255,255,.45)!important;
   }
 }
+
+/* Unified EXAM LIBRARY emblem across student and auth surfaces */
+.el-sidebar-logo{width:46px;height:46px;flex:none;object-fit:contain;filter:drop-shadow(0 3px 7px rgba(8,42,110,.22))}
+.auth-brand-logo{width:48px;height:48px;flex:none;object-fit:contain;filter:drop-shadow(0 3px 9px rgba(0,0,0,.22))}
+.auth-mobile-logo .auth-brand-logo{width:42px;height:42px;filter:drop-shadow(0 3px 7px rgba(8,42,110,.2))}
