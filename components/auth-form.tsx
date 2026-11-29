@@ -30,14 +30,14 @@ export default function AuthForm({ mode }: { mode: Mode }) {
 
   return <main className="auth-shell">
     <section className="auth-brand-panel">
-      <Link href="/" className="auth-brand"><span className="brand-mark">E</span><span>EXAM LIBRARY<small>YOUR STUDY SPACE</small></span></Link>
+      <Link href="/" className="auth-brand"><img className="auth-brand-logo" src="/exam-library/exam-library-logo.svg" alt="" /><span>EXAM LIBRARY<small>YOUR STUDY SPACE</small></span></Link>
       <div className="auth-brand-copy"><span className="auth-kicker">A BETTER PLACE TO FOCUS</span><h1>Your study routine,<br/>made simpler.</h1><p>Library information and your student services in one organized space.</p><div className="auth-feature"><ShieldCheck size={18}/> A dedicated student portal experience</div></div>
       <small className="auth-brand-foot">© {new Date().getFullYear()} EXAM LIBRARY</small>
     </section>
     <section className="auth-form-panel">
       <div className="auth-form-wrap">
         <Link href="/" className="auth-back">← Back to student portal</Link>
-        <div className="auth-mobile-logo"><span className="brand-mark">E</span><b>EXAM LIBRARY</b></div>
+        <div className="auth-mobile-logo"><img className="auth-brand-logo" src="/exam-library/exam-library-logo.svg" alt="" /><b>EXAM LIBRARY</b></div>
         <div className="auth-heading"><div className="auth-icon"><BookOpen size={22}/></div><h2>{title}</h2><p>{subtitle}</p></div>
         {submitted ? <div className="auth-success"><CheckCircle2 size={28}/><strong>{mode === "register" ? "Registration request prepared" : mode === "forgot" ? "Reset request prepared" : "Sign-in form submitted"}</strong><p>{mode === "register" ? "This preview does not create an account. In the live system, your request will remain Pending Approval until the library verifies it." : mode === "forgot" ? "OTP delivery and password reset are not connected in this frontend preview. No SMS was sent and no password was changed." : "Authentication is not connected yet. No account session was created."}</p><button className="primary-btn" onClick={() => setSubmitted(false)}>Back to form</button></div> :
         <form className="auth-form" onSubmit={submit}>
