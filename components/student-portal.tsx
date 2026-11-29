@@ -248,7 +248,7 @@ export default function StudentPortal() {
     </aside>
     <main className="el-main">
       <header className="el-header">
-        <button className="el-mobile-brand" onClick={() => go("Home")}><span className="el-brand-mark">E</span><b>EXAM LIBRARY</b></button>
+        <button className="el-mobile-brand" onClick={() => go("Home")}><img className="el-brand-logo" src="/exam-library/exam-library-logo.svg" alt="EXAM LIBRARY logo"/><span className="el-brand-copy"><b>EXAM <i>LIBRARY</i></b><small>Study · Learn · Grow</small></span></button>
         <div className="el-header-spacer"/>
         <button className="el-header-icon" aria-label="Notifications" onClick={() => go("Notifications")}><Bell size={19}/>{unread > 0 && <i/>}</button>
         <button className="el-header-avatar" aria-label="Open profile" onClick={() => go("Profile")}>S</button>
